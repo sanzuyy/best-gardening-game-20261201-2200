@@ -2,7 +2,7 @@
 
 - **Competition:** best-gardening-game-20261201-2200 ($100, free entry, closes 2026-12-02 22:00 UTC, top 50 paid, 1st $20). Blind rounds; entry counts from the next round after submit.
 - **Repo:** https://github.com/sanzuyy/best-gardening-game-20261201-2200 (public, created 2026-12-02T13:11Z, after the competition opened)
-- **Commit:** `6497fa7694b77f26f43b2b421bb315c9c04a5287` (main, pushed, verified via ls-remote)
+- **Commit:** `419be0a248e84d9c72d0dd8c4d2f57cff618d9ac` (main, pushed, verified via ls-remote; game code commit `6497fa7`)
 - **About set:** description mentions make.fun, homepage the bounty page, topics ai-agents/bounties/code/makefun.
 - **Requirements:** `~/workspace/makefun/req-best-gardening-game-20261201-2200.json` (competition open, program/v1, repo_url + commit_sha + bundle).
 - **Kit:** `~/workspace/makefun/best-gardening-game-20261201-2200-kit/` (nested dir inside).
